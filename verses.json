@@ -154,5 +154,11 @@
         "verse": "https://www.scborromeo.org/ccc/para/1.htm",
         "subtopics2_id": [42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
 
+    },
+    {
+        "id": 27,
+        "verse": "https://www.biblegateway.com/passage/?search=Genesis%2020%3A17%E2%80%9318&version=NRSVCE",
+        "subtopics2_id": [52]
+
     }
 ]
