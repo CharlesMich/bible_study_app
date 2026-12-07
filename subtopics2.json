@@ -243,5 +243,25 @@
         "id": 52,
         "name": "God heals Abimelech's family",
         "subtopic_id": 25
+    },
+    {
+        "id": 53,
+        "name": "God heals Sarah",
+        "subtopic_id": 25
+    },
+    {
+        "id": 54,
+        "name": "God heals Rebekah",
+        "subtopic_id": 25
+    },
+    {
+        "id": 55,
+        "name": "God heals Leah",
+        "subtopic_id": 25
+    },
+    {
+        "id": 56,
+        "name": "God heals Rachel",
+        "subtopic_id": 25
     }
 ]
