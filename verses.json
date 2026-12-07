@@ -184,6 +184,30 @@
         "verse": "https://www.biblegateway.com/passage/?search=Genesis%2030%3A22%E2%80%9324&version=NRSVCE",
         "subtopics2_id": [56]
 
+    },
+    {
+        "id": 32,
+        "verse": "https://www.biblegateway.com/passage/?search=exo%204%3A6-7&version=NRSVCE",
+        "subtopics2_id": [57]
+
+    },
+    {
+        "id": 33,
+        "verse": "https://www.biblegateway.com/passage/?search=Exodus%208%3A8%E2%80%9313&version=NRSVCE",
+        "subtopics2_id": [58]
+
+    },
+    {
+        "id": 34,
+        "verse": "https://www.biblegateway.com/passage/?search=Exodus%208%3A28%E2%80%9331&version=NRSVCE",
+        "subtopics2_id": [59]
+
+    },
+    {
+        "id": 35,
+        "verse": "https://www.biblegateway.com/passage/?search=Exodus%2010%3A16%E2%80%9319&version=NRSVCE",
+        "subtopics2_id": [60]
+
     }
 
 ]

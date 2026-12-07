@@ -263,5 +263,22 @@
         "id": 56,
         "name": "God heals Rachel",
         "subtopic_id": 25
+    },
+    {
+        "id": 57,
+        "name": "God restores Moses' hand",
+        "subtopic_id": 25
+    },{
+        "id": 58,
+        "name": "God removes plagues of frogs",
+        "subtopic_id": 25
+    },{
+        "id": 59,
+        "name": "God removes plagues of flies",
+        "subtopic_id": 25
+    },{
+        "id": 60,
+        "name": "God removes plagues of locusts",
+        "subtopic_id": 25
     }
 ]
