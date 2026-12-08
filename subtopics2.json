@@ -280,5 +280,21 @@
         "id": 60,
         "name": "God removes plagues of locusts",
         "subtopic_id": 25
+    },
+    {
+        "id": 61,
+        "name": "Moses intercedes for Miriam",
+        "subtopic_id": 25
+    },
+    {
+        "id": 62,
+        "name": "Aaron atones for Israelites",
+        "subtopic_id": 25
+    },
+    {
+        "id": 63,
+        "name": "Israelites are healed of snake bites",
+        "subtopic_id": 25
     }
+
 ]
