@@ -234,5 +234,23 @@
         "verse": "https://www.biblegateway.com/passage/?search=1%20sam%206%3A1-3&version=NRSVCE",
         "subtopics2_id": [65]
 
+    },
+    {
+        "id": 41,
+        "verse": "https://www.biblegateway.com/passage/?search=2%20Samuel%2024%3A15%E2%80%9317&version=NRSVCE",
+        "subtopics2_id": [66]
+
+    },
+    {
+        "id": 42,
+        "verse": "https://www.biblegateway.com/passage/?search=1%20Kings%2013%3A4%E2%80%936&version=NRSVCE",
+        "subtopics2_id": [67]
+
+    },
+    {
+        "id": 43,
+        "verse": "https://www.biblegateway.com/passage/?search=1%20Kings%2017%3A17%E2%80%9324&version=NRSVCE",
+        "subtopics2_id": [68]
+
     }
 ]
