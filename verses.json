@@ -224,5 +224,15 @@
         "verse": "https://www.biblegateway.com/passage/?search=Numbers%2021%3A4%E2%80%939&version=NRSVCE",
         "subtopics2_id": [63]
 
+    },{
+        "id": 39,
+        "verse": "https://www.biblegateway.com/passage/?search=1%20Samuel%201%3A9%E2%80%9320&version=NRSVCE",
+        "subtopics2_id": [64]
+
+    },{
+        "id": 40,
+        "verse": "https://www.biblegateway.com/passage/?search=1%20sam%206%3A1-3&version=NRSVCE",
+        "subtopics2_id": [65]
+
     }
 ]
