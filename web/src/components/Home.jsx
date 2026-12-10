@@ -49,6 +49,11 @@ function Home() {
       type: "external",
       url: "https://www.youtube.com/@Callonhim",
     },
+    {
+      name: "Dail Mass Reading",
+      type: "external",
+      url: "https://bible.usccb.org/daily-bible-reading?gad_source=1&gad_campaignid=254779705&gbraid=0AAAAADj1rl_IhDZNS_cHHF9ftQf20YXW5&gclid=CjwKCAiAuOnYBhA1EiwAH9Hv_KnX3U_ArcZZjcHgGYwRjzqMaEI1FZsRzH1u03C8UobslEu1m5X--xoCcngQAvD_BwE",
+    }
   ];
 
   function handleClick(item) {
