@@ -252,5 +252,47 @@
         "verse": "https://www.biblegateway.com/passage/?search=1%20Kings%2017%3A17%E2%80%9324&version=NRSVCE",
         "subtopics2_id": [68]
 
+    },
+    {
+        "id": 44,
+        "verse": "https://www.biblegateway.com/passage/?search=2%20kings%204%3A8-17&version=NRSVCE",
+        "subtopics2_id": [69]
+
+    },
+    {
+        "id": 45,
+        "verse": "https://www.biblegateway.com/passage/?search=2%20Kings%204%3A18%E2%80%9337&version=NRSVCE",
+        "subtopics2_id": [70]
+
+    },
+    {
+        "id": 46,
+        "verse": "https://www.biblegateway.com/passage/?search=2%20Kings%204%3A38%E2%80%9341&version=NRSVCE",
+        "subtopics2_id": [71]
+
+    },
+    {
+        "id": 47,
+        "verse": "https://www.biblegateway.com/passage/?search=2%20kings%204%3A8-17&version=NRSVCE",
+        "subtopics2_id": [72]
+
+    },
+    {
+        "id": 48,
+        "verse": "https://www.biblegateway.com/passage/?search=2%20kings%204%3A8-17&version=NRSVCE",
+        "subtopics2_id": [73]
+
+    },
+    {
+        "id": 49,
+        "verse": "https://www.biblegateway.com/passage/?search=2%20kings%204%3A8-17&version=NRSVCE",
+        "subtopics2_id": [74]
+
+    },
+    {
+        "id": 50,
+        "verse": "https://www.biblegateway.com/passage/?search=2%20Kings%2020%3A1%E2%80%9311&version=NRSVCE",
+        "subtopics2_id": [74]
+
     }
 ]

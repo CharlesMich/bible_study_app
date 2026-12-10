@@ -320,6 +320,35 @@
         "id": 68,
         "name": "Elijah raises the widow's son",
         "subtopic_id": 25
+    },
+     {
+        "id": 69,
+        "name": "Shunamite woman is blessed with a son",
+        "subtopic_id": 25
+    },
+     {
+        "id": 70,
+        "name": "Elisha raises a woman's son from the dead",
+        "subtopic_id": 25
+    },
+     {
+        "id": 71,
+        "name": "Elisha makes a poisoned stew harmless",
+        "subtopic_id": 25
+    },
+     {
+        "id": 72,
+        "name": "Naaman is healed of leprosy",
+        "subtopic_id": 25
+    },
+     {
+        "id": 73,
+        "name": "Dead man is revived when he touches Elisha's bones",
+        "subtopic_id": 25
+    },
+     {
+        "id": 74,
+        "name": "King Hezekiah is healed of a terminal illness",
+        "subtopic_id": 25
     }
-
 ]
