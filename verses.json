@@ -290,11 +290,23 @@
         "subtopics2_id": [74]
 
     },
-   
     {
         "id": 50,
         "verse": "https://www.biblegateway.com/passage/?search=1%20Chronicles%2021%3A14%E2%80%9330&version=NRSVCE",
         "subtopics2_id": [75]
 
+    },
+   
+    {
+        "id": 51,
+        "verse": "https://www.biblegateway.com/passage/?search=2%20Chronicles%2030%3A18%E2%80%9320&version=NRSVCE",
+        "subtopics2_id": [76]
+
+    },
+   
+    {
+        "id": 52,
+        "verse": "https://www.biblegateway.com/passage/?search=2%20Chronicles%2032%3A24%E2%80%9326&version=NRSVCE",
+        "subtopics2_id": [77]
     }
 ]

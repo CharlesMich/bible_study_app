@@ -355,5 +355,15 @@
         "id": 75,
         "name": "David intercedes and God stops the plague",
         "subtopic_id": 25
+    },
+     {
+        "id": 76,
+        "name": "Hezekiah prays for the people, and the Lord heals them",
+        "subtopic_id": 25
+    },
+     {
+        "id": 77,
+        "name": "Hezekiah is healed of his terminal illness",
+        "subtopic_id": 25
     }
 ]
