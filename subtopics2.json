@@ -365,5 +365,25 @@
         "id": 77,
         "name": "Hezekiah is healed of his terminal illness",
         "subtopic_id": 25
+    },
+     {
+        "id": 78,
+        "name": "God hears the prayers of Tobit and Sarah and sends the angel Raphael to heal them.",
+        "subtopic_id": 25
+    },
+     {
+        "id": 79,
+        "name": "Raphael instructs Tobias on the medicinal use of the fish's organs.",
+        "subtopic_id": 25
+    },
+     {
+        "id": 80,
+        "name": "Tobias, following Raphael's instructions, restores his father's eyesight.",
+        "subtopic_id": 25
+    },
+     {
+        "id": 81,
+        "name": "Raphael reveals that God sent him to heal Tobit and Sarah",
+        "subtopic_id": 25
     }
 ]
