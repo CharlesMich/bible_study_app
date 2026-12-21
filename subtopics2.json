@@ -400,5 +400,25 @@
         "id": 84,
         "name": "Deliverance of a man with an unclean spirit in the synagogue (Mark)",
         "subtopic_id": 25
+    },
+     {
+        "id": 85,
+        "name": "Deliverance of a man with an unclean spirit in the synagogue (Luke)",
+        "subtopic_id": 25
+    },
+     {
+        "id": 86,
+        "name": "Healing of Peter's mother-in-law from fever (Matthew)",
+        "subtopic_id": 25
+    },
+     {
+        "id": 87,
+        "name": "Healing of Peter's mother-in-law from fever (Mark)",
+        "subtopic_id": 25
+    },
+     {
+        "id": 88,
+        "name": "Healing of Peter's mother-in-law from fever (Luke)",
+        "subtopic_id": 25
     }
 ]
