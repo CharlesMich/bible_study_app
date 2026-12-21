@@ -385,5 +385,20 @@
         "id": 81,
         "name": "Raphael reveals that God sent him to heal Tobit and Sarah",
         "subtopic_id": 25
+    },
+     {
+        "id": 82,
+        "name": "God heals Hezekiah after hearing his prayers and seeing his tears",
+        "subtopic_id": 25
+    },
+     {
+        "id": 83,
+        "name": "Healing of the royal official's son",
+        "subtopic_id": 25
+    },
+     {
+        "id": 84,
+        "name": "Deliverance of a man with an unclean spirit in the synagogue (Mark)",
+        "subtopic_id": 25
     }
 ]

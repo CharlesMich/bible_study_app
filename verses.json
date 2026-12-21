@@ -332,5 +332,23 @@
         "id": 55,
         "verse": "https://www.biblegateway.com/passage/?search=Tobit%2012%3A11%E2%80%9315&version=NRSVCE",
         "subtopics2_id": [81]
+    },
+   
+    {
+        "id": 56,
+        "verse": "https://www.biblegateway.com/passage/?search=Isaiah%2038%3A1%E2%80%9322&version=NRSVCE",
+        "subtopics2_id": [82]
+    },
+   
+    {
+        "id": 57,
+        "verse": "https://www.biblegateway.com/passage/?search=John%204%3A46%E2%80%9354&version=NRSVCE",
+        "subtopics2_id": [83]
+    },
+   
+    {
+        "id": 58,
+        "verse": "https://www.biblegateway.com/passage/?search=Mark%201%3A21%E2%80%9328&version=NRSVCE",
+        "subtopics2_id": [84]
     }
 ]
