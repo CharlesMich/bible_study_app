@@ -420,5 +420,20 @@
         "id": 88,
         "name": "Healing of Peter's mother-in-law from fever (Luke)",
         "subtopic_id": 25
+    },
+     {
+        "id": 89,
+        "name": "Cleansing of a man with leprosy (Matt 8:1-4)",
+        "subtopic_id": 25
+    },
+     {
+        "id": 90,
+        "name": "Cleansing of a man with leprosy (Mark 1:40-45)",
+        "subtopic_id": 25
+    },
+     {
+        "id": 91,
+        "name": "Cleansing of a man with leprosy (Luke 5:12-16)",
+        "subtopic_id": 25
     }
 ]
