@@ -443,7 +443,7 @@
     },
      {
         "id": 93,
-        "name": "Healing of the paralytic lowered through the roof",
+        "name": "Healing of the paralytic lowered through the roof (Mark)",
         "subtopic_id": 25
     },
      {
@@ -469,6 +469,21 @@
      {
         "id": 98,
         "name": "Healing of the man with a withered hand (Luke)",
+        "subtopic_id": 25
+    },
+     {
+        "id": 99,
+        "name": "Healing of the centurion's servant (Matt)",
+        "subtopic_id": 25
+    },
+     {
+        "id": 100,
+        "name": "Healing of the centurion's servant (Luke)",
+        "subtopic_id": 25
+    },
+     {
+        "id": 101,
+        "name": "Raising of the widow of Nain's son",
         "subtopic_id": 25
     }
 ]
