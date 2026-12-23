@@ -450,5 +450,25 @@
         "id": 94,
         "name": "Healing of the paralytic lowered through the roof (Luke)",
         "subtopic_id": 25
+    },
+     {
+        "id": 95,
+        "name": "Healing of the invalid at the pool of Bethesda",
+        "subtopic_id": 25
+    },
+     {
+        "id": 96,
+        "name": "Healing of the man with a withered hand (Matt)",
+        "subtopic_id": 25
+    },
+     {
+        "id": 97,
+        "name": "Healing of the man with a withered hand (Mark)",
+        "subtopic_id": 25
+    },
+     {
+        "id": 98,
+        "name": "Healing of the man with a withered hand (Luke)",
+        "subtopic_id": 25
     }
 ]
