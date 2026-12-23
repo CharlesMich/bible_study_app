@@ -485,5 +485,40 @@
         "id": 101,
         "name": "Raising of the widow of Nain's son",
         "subtopic_id": 25
+    },
+     {
+        "id": 102,
+        "name": "Healing of a blind and mute demoniac",
+        "subtopic_id": 25
+    },
+     {
+        "id": 103,
+        "name": "Deliverance of the Gerasene/Gadarene demoniac(s) (Matt)",
+        "subtopic_id": 25
+    },
+     {
+        "id": 104,
+        "name": "Deliverance of the Gerasene/Gadarene demoniac(s) (Mark)",
+        "subtopic_id": 25
+    },
+     {
+        "id": 105,
+        "name": "Deliverance of the Gerasene/Gadarene demoniac(s) (Luke)",
+        "subtopic_id": 25
+    },
+     {
+        "id": 106,
+        "name": "Healing of the woman with twelve years of bleeding (Matt)",
+        "subtopic_id": 25
+    },
+     {
+        "id": 107,
+        "name": "Healing of the woman with twelve years of bleeding (Mark)",
+        "subtopic_id": 25
+    },
+     {
+        "id": 108,
+        "name": "Healing of the woman with twelve years of bleeding (Luke)",
+        "subtopic_id": 25
     }
 ]

@@ -452,5 +452,47 @@
         "id": 75,
         "verse": "https://www.biblegateway.com/passage/?search=Luke%207%3A11%E2%80%9317&version=NRSVCE",
         "subtopics2_id": [101]
+    },
+   
+    {
+        "id": 76,
+        "verse": "https://www.biblegateway.com/passage/?search=Matthew%2012%3A22%E2%80%9323&version=NRSVCE",
+        "subtopics2_id": [102]
+    },
+   
+    {
+        "id": 77,
+        "verse": "https://www.biblegateway.com/passage/?search=Matthew%208%3A28%E2%80%9334&version=NRSVCE",
+        "subtopics2_id": [103]
+    },
+   
+    {
+        "id": 78,
+        "verse": "https://www.biblegateway.com/passage/?search=Mark%205%3A1%E2%80%9320&version=NRSVCE",
+        "subtopics2_id": [104]
+    },
+   
+    {
+        "id": 79,
+        "verse": "https://www.biblegateway.com/passage/?search=Luke%208%3A26%E2%80%9339&version=NRSVCE",
+        "subtopics2_id": [105]
+    },
+   
+    {
+        "id": 80,
+        "verse": "https://www.biblegateway.com/passage/?search=Matthew%209%3A20%E2%80%9322%3B&version=NRSVCE",
+        "subtopics2_id": [106]
+    },
+   
+    {
+        "id": 81,
+        "verse": "https://www.biblegateway.com/passage/?search=Mark%205%3A25%E2%80%9334&version=NRSVCE",
+        "subtopics2_id": [107]
+    },
+   
+    {
+        "id": 82,
+        "verse": "https://www.biblegateway.com/passage/?search=Luke%208%3A43%E2%80%9348&version=NRSVCE",
+        "subtopics2_id": [108]
     }
 ]
