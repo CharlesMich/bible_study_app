@@ -494,5 +494,23 @@
         "id": 82,
         "verse": "https://www.biblegateway.com/passage/?search=Luke%208%3A43%E2%80%9348&version=NRSVCE",
         "subtopics2_id": [108]
+    },
+   
+    {
+        "id": 83,
+        "verse": "https://www.biblegateway.com/passage/?search=Matthew%209%3A18%E2%80%9326&version=NRSVCE",
+        "subtopics2_id": [109]
+    },
+   
+    {
+        "id": 84,
+        "verse": "https://www.biblegateway.com/passage/?search=Mark%205%3A21%E2%80%9343&version=NRSVCE",
+        "subtopics2_id": [110]
+    },
+   
+    {
+        "id": 85,
+        "verse": "https://www.biblegateway.com/passage/?search=Luke%208%3A40%E2%80%9356&version=NRSVCE",
+        "subtopics2_id": [111]
     }
 ]

@@ -520,5 +520,20 @@
         "id": 108,
         "name": "Healing of the woman with twelve years of bleeding (Luke)",
         "subtopic_id": 25
+    },
+     {
+        "id": 109,
+        "name": "Raising of Jairus' daughter (Matt)",
+        "subtopic_id": 25
+    },
+     {
+        "id": 110,
+        "name": "Raising of Jairus' daughter (Mark)",
+        "subtopic_id": 25
+    },
+     {
+        "id": 111,
+        "name": "Raising of Jairus' daughter (Luke)",
+        "subtopic_id": 25
     }
 ]
