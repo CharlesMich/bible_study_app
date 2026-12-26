@@ -535,5 +535,10 @@
         "id": 111,
         "name": "Raising of Jairus' daughter (Luke)",
         "subtopic_id": 25
+    },
+     {
+        "id": 112,
+        "name": "Healing of two blind men",
+        "subtopic_id": 25
     }
 ]

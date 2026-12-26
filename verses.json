@@ -512,5 +512,11 @@
         "id": 85,
         "verse": "https://www.biblegateway.com/passage/?search=Luke%208%3A40%E2%80%9356&version=NRSVCE",
         "subtopics2_id": [111]
+    },
+   
+    {
+        "id": 86,
+        "verse": "https://www.biblegateway.com/passage/?search=Matthew%209%3A27%E2%80%9331&version=NRSVCE",
+        "subtopics2_id": [112]
     }
 ]
