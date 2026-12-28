@@ -728,5 +728,19 @@
     "id": 150,
     "name": "Jesus welcomes the crowds and heals those needing healing",
     "subtopic_id": 25
+}, {
+    "id": 151,
+    "name": "The twelve apostles cast out demons, anoint the sick with oil and heal them (Mark)",
+    "subtopic_id": 25
+},
+{
+    "id": 152,
+    "name": "The twelve apostles receive authority over demons and diseases and heal people everywhere (Luke)",
+    "subtopic_id": 25
+},
+{
+    "id": 153,
+    "name": "The seventy-two disciples return rejoicing that demons submit to them in the name of Jesus",
+    "subtopic_id": 25
 }
 ]
