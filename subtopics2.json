@@ -540,5 +540,94 @@
         "id": 112,
         "name": "Healing of two blind men",
         "subtopic_id": 25
-    }
+    }, {
+    "id": 113,
+    "name": "Deliverance of a mute demoniac",
+    "subtopic_id": 25
+},
+{
+    "id": 114,
+    "name": "Deliverance of the Canaanite woman's daughter (Matt)",
+    "subtopic_id": 25
+},
+{
+    "id": 115,
+    "name": "Deliverance of the Syrophoenician woman's daughter (Mark)",
+    "subtopic_id": 25
+},
+{
+    "id": 116,
+    "name": "Healing of a deaf man with a speech impediment",
+    "subtopic_id": 25
+},
+{
+    "id": 117,
+    "name": "Healing of the blind man at Bethsaida",
+    "subtopic_id": 25
+},
+{
+    "id": 118,
+    "name": "Deliverance of a boy afflicted by an evil spirit (Matt)",
+    "subtopic_id": 25
+},
+{
+    "id": 119,
+    "name": "Deliverance of a boy afflicted by an evil spirit (Mark)",
+    "subtopic_id": 25
+},
+{
+    "id": 120,
+    "name": "Deliverance of a boy afflicted by an evil spirit (Luke)",
+    "subtopic_id": 25
+},
+{
+    "id": 121,
+    "name": "Healing of the man born blind",
+    "subtopic_id": 25
+},
+{
+    "id": 122,
+    "name": "Deliverance of a mute man",
+    "subtopic_id": 25
+},
+{
+    "id": 123,
+    "name": "Healing of a woman crippled for eighteen years",
+    "subtopic_id": 25
+},
+{
+    "id": 124,
+    "name": "Healing of a man suffering from dropsy",
+    "subtopic_id": 25
+},
+{
+    "id": 125,
+    "name": "Cleansing of ten lepers",
+    "subtopic_id": 25
+},
+{
+    "id": 126,
+    "name": "Raising of Lazarus from the dead",
+    "subtopic_id": 25
+},
+{
+    "id": 127,
+    "name": "Healing of two blind men near Jericho (Matt)",
+    "subtopic_id": 25
+},
+{
+    "id": 128,
+    "name": "Healing of blind Bartimaeus (Mark)",
+    "subtopic_id": 25
+},
+{
+    "id": 129,
+    "name": "Healing of a blind man near Jericho (Luke)",
+    "subtopic_id": 25
+},
+{
+    "id": 130,
+    "name": "Healing of the severed ear of the high priest's servant",
+    "subtopic_id": 25
+}
 ]
