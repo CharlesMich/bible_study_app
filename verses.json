@@ -721,5 +721,74 @@
     "id": 127,
     "verse": "https://www.biblegateway.com/passage/?search=Luke%2010%3A17%E2%80%9320&version=NRSVCE",
     "subtopics2_id": [153]
+}, {
+    "id": 128,
+    "verse": "https://www.biblegateway.com/passage/?search=Acts%202%3A43&version=NRSVCE",
+    "subtopics2_id": [154]
+},
+{
+    "id": 129,
+    "verse": "https://www.biblegateway.com/passage/?search=Acts%203%3A1%E2%80%9316&version=NRSVCE",
+    "subtopics2_id": [155]
+},
+{
+    "id": 130,
+    "verse": "https://www.biblegateway.com/passage/?search=Acts%205%3A12%E2%80%9316&version=NRSVCE",
+    "subtopics2_id": [156]
+},
+{
+    "id": 131,
+    "verse": "https://www.biblegateway.com/passage/?search=Acts%208%3A5%E2%80%938&version=NRSVCE",
+    "subtopics2_id": [157]
+},
+{
+    "id": 132,
+    "verse": "https://www.biblegateway.com/passage/?search=Acts%209%3A10%E2%80%9319&version=NRSVCE",
+    "subtopics2_id": [158]
+},
+{
+    "id": 133,
+    "verse": "https://www.biblegateway.com/passage/?search=Acts%209%3A32%E2%80%9335&version=NRSVCE",
+    "subtopics2_id": [159]
+},
+{
+    "id": 134,
+    "verse": "https://www.biblegateway.com/passage/?search=Acts%209%3A36%E2%80%9342&version=NRSVCE",
+    "subtopics2_id": [160]
+},
+{
+    "id": 135,
+    "verse": "https://www.biblegateway.com/passage/?search=Acts%2014%3A8%E2%80%9310&version=NRSVCE",
+    "subtopics2_id": [161]
+},
+{
+    "id": 136,
+    "verse": "https://www.biblegateway.com/passage/?search=Acts%2016%3A16%E2%80%9318&version=NRSVCE",
+    "subtopics2_id": [162]
+},
+{
+    "id": 137,
+    "verse": "https://www.biblegateway.com/passage/?search=Acts%2019%3A11%E2%80%9312&version=NRSVCE",
+    "subtopics2_id": [163]
+},
+{
+    "id": 138,
+    "verse": "https://www.biblegateway.com/passage/?search=Acts%2020%3A7%E2%80%9312&version=NRSVCE",
+    "subtopics2_id": [164]
+},
+{
+    "id": 139,
+    "verse": "https://www.biblegateway.com/passage/?search=Acts%2028%3A3%E2%80%936&version=NRSVCE",
+    "subtopics2_id": [165]
+},
+{
+    "id": 140,
+    "verse": "https://www.biblegateway.com/passage/?search=Acts%2028%3A7%E2%80%938&version=NRSVCE",
+    "subtopics2_id": [166]
+},
+{
+    "id": 141,
+    "verse": "https://www.biblegateway.com/passage/?search=Acts%2028%3A9&version=NRSVCE",
+    "subtopics2_id": [167]
 }
 ]
